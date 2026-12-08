@@ -1,0 +1,33 @@
+[build]
+  command = "node --check netlify/server/index.mjs"
+  publish = "static"
+
+[server]
+  path = ["/edu/*", "/outerspace", "/outerspace/*", "/reviews/*"]
+
+[dev]
+  framework = "#static"
+
+[[redirects]]
+  from = "/news"
+  to = "/apps.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/algebra"
+  to = "/games.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/diagnostic"
+  to = "/settings.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/scripts/index.js"
+  to = "/scripts/netlify-catalog.js"
+  status = 200
+  force = true
