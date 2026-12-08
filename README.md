@@ -20,7 +20,7 @@
 
 <h2 align="center">Deployment</h2>
 
-You can **NOT** deploy to Netlify, Cloudflare Pages, Github Pages or any other **static** Web Host.
+The default Node server requires a host that runs Express. The Netlify configuration publishes the existing pages, opens external Apps and Games catalog entries directly, and serves `/edu/` assets only from the original Interstellar asset repository. Arbitrary proxy browsing, including the Tabs address bar, is not available on Netlify. Assets that the original repository no longer serves return 404.
 
 > **Note**
 > Join our [Discord Server](https://discord.gg/interstellar) for more options & tutorials.
